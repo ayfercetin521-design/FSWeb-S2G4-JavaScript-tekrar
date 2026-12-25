@@ -131,7 +131,8 @@ console.log(besyuzdenkucuksayilar.length);
 
 // 3e çözümü
 
-/* kodlar buraya */
+siralisayilar = [...besyuzdenkucuksayilar].sort((a, b) => a - b);
+console.log(siralisayilar);
 
 // 3f çözümü
 
