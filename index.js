@@ -136,7 +136,21 @@ console.log(siralisayilar);
 
 // 3f çözümü
 
-/* kodlar buraya */
+tekraredensayilar = [];
+const tekrarlar = {};
+for (const sayi of sayilar) {
+  if (tekrarlar[sayi]) {
+    tekrarlar[sayi]++;
+  } else {
+    tekrarlar[sayi] = 1;
+  }
+}
+for (const sayi in tekrarlar) {
+  if (tekrarlar[sayi] > 1) {
+    tekraredensayilar.push(`${sayi} sayısı ${tekrarlar[sayi]} kere tekrar edilmiştir`);
+  }
+}
+console.log(tekraredensayilar);
 
 /*  Bu satırın aşağısındaki kodları lütfen değiştirmeyin  */
 
