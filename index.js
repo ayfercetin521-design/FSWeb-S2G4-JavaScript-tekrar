@@ -111,7 +111,13 @@ for (let i = 0; i < sayilar.length; i++) {
 console.log(enbuyuk, enkucuk);
 // 3b çözümü:
 
-/* kodlar buraya */
+ucetambolunenler = [];
+sayilar.forEach((sayi) => {
+  if (sayi % 3 === 0) {
+    ucetambolunenler.push(sayi);
+  }
+});
+console.log(ucetambolunenler.length);
 
 // 3c çözümü:
 
